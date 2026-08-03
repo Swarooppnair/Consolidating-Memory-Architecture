@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+faiss-cpu
+rank-bm25
+numpy
+
+# Only needed for rome_edit.py (offline weight editing, not the live server)
+torch
+transformers

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Data & Database files
+data/*.db
+data/*.faiss
+data/*.json
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.env
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
